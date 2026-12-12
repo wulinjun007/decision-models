@@ -1,2 +1,20 @@
-# decision-models
-Evidence-driven decision knowledge: celebrity failures and thinking models for wealth creation
+# 决策模型
+
+证据驱动的决策知识系统：从高影响力人物的可核验失败中提取可操作的思维模型。
+
+## 本地预览
+
+直接打开 `index.html`。
+
+## 部署
+
+本仓库已配置为静态站点，可直接通过 GitHub Pages 发布。
+
+## 原则
+
+- 一手素材优先
+- 证据分级与可追溯
+- 明确失效边界
+- 可操作的决策协议
+
+本站不提供投资建议。
